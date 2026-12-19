@@ -1,0 +1,17 @@
+.brief-hero{padding-block-end:clamp(2rem,4vw,3rem)}
+.brief-area{max-width:60rem}
+.brief-form{display:grid;gap:1.55rem}
+.brief-form[hidden],.brief-result[hidden]{display:none}
+.brief-form fieldset{margin:0;padding:0 0 1.15rem;border:0;border-bottom:1px solid var(--line);min-inline-size:0}
+.brief-form legend{padding:0 0 .45rem;font-weight:700;font-size:1.12rem}
+.brief-form legend span{color:var(--lime);font-family:var(--mono)}
+.brief-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+.brief-options label{display:flex;align-items:center;gap:.45rem;min-height:44px;padding:.5rem .65rem;border:1px solid var(--line);border-radius:.32rem;cursor:pointer;font-size:.95rem}
+.brief-options label:hover,.brief-options label:focus-within{border-color:var(--lime)}
+.brief-options input{flex:0 0 auto;accent-color:var(--lime);margin:0}
+.brief-options label:has(input:checked){border-color:var(--lime);background:#d7eeae15}
+.brief-result{margin-block-start:2rem;padding:clamp(1rem,3vw,2rem);border:1px solid var(--lime);border-radius:.32rem}
+.brief-result label,.brief-result textarea{display:block}
+.brief-result label{margin-block-start:1rem;font-weight:700}
+.brief-result textarea{width:100%;margin-block-start:.4rem;padding:.7rem;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:.32rem;font:inherit;resize:vertical}
+@media(max-width:700px){.brief-options{grid-template-columns:1fr}}

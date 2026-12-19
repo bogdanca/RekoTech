@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brief pentru site de prezentare: 5 întrebări | Reko Tech</title>
+  <meta name="description" content="Alege ce vrei să facă site-ul firmei tale și află dacă îți trebuie o singură pagină sau mai multe. Primești un brief pe care îl poți copia, fără cont.">
+  <link rel="canonical" href="https://rekotech.ro/brief-site-prezentare/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Reko Tech">
+  <meta property="og:title" content="Brief pentru site de prezentare: 5 întrebări">
+  <meta property="og:description" content="Alege ce vrei să facă site-ul firmei tale și primești un brief pe care îl poți copia, fără cont.">
+  <meta property="og:url" content="https://rekotech.ro/brief-site-prezentare/">
+  <meta property="og:image" content="https://rekotech.ro/assets/img/site-prezentare-social.png">
+  <meta property="og:image:alt" content="Reko Tech · Site-uri de prezentare pentru firme mici">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/site-brief.css">
+  <script src="/assets/js/site-brief.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Sari la conținut</a>
+  <header class="site-header" id="page-top">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ro/" aria-label="Reko Tech"><img src="/assets/img/reko-tech-logo.svg" alt="Reko Tech" width="116" height="44"></a>
+      <nav class="nav" aria-label="Navigare"><a href="/site-prezentare/">Site-uri de prezentare</a><a href="/cat-costa-un-site-de-prezentare/">Ghid de preț</a><a href="/ro/#contact">Contact</a></nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero brief-hero">
+      <p class="eyebrow"><span aria-hidden="true"></span><span>Instrument gratuit · Fără cont</span></p>
+      <h1>Ce site îi trebuie firmei tale?</h1>
+      <p class="lead">Răspunde la cinci întrebări și primești un brief scurt pe care îl poți folosi ca să ceri o ofertă.</p>
+      <p class="hero-detail">Nu cer nume, telefon sau e-mail. Alegerile rămân în pagina asta și se pierd când o închizi. Nimic nu se trimite automat.</p>
+      <div class="actions"><a class="btn primary" href="#intrebari">Începe brief-ul</a><a class="btn ghost" href="#checklist">Vezi lista de pregătire</a></div>
+    </section>
+    <section class="section brief-area" id="intrebari" aria-labelledby="questions-title">
+      <header class="section-head"><p class="section-no" aria-hidden="true">01</p><h2 id="questions-title">Cinci alegeri pentru prima ofertă</h2></header>
+      <noscript><p>Brief-ul interactiv are nevoie de JavaScript. Poți folosi <a href="#checklist">lista de pregătire</a> și fără el.</p></noscript>
+      <form class="brief-form" id="brief-form" action="#intrebari" hidden>
+        <fieldset><legend><span>1.</span> Ce vrei să facă vizitatorul?</legend><div class="brief-options">
+          <label><input required name="goal" value="call" type="radio"> Să sune sau să scrie</label>
+          <label><input name="goal" value="visit" type="radio"> Să găsească programul și adresa</label>
+          <label><input name="goal" value="book" type="radio"> Să înceapă o programare</label>
+        </div></fieldset>
+        <fieldset><legend><span>2.</span> Cât de diferite sunt serviciile?</legend><div class="brief-options">
+          <label><input required name="scope" value="one" type="radio"> Unul principal sau câteva similare</label>
+          <label><input name="scope" value="many" type="radio"> Mai multe, cu explicații distincte</label>
+          <label><input name="scope" value="unsure" type="radio"> Încă nu știu</label>
+        </div></fieldset>
+        <fieldset><legend><span>3.</span> Unde lucrezi cu clienții?</legend><div class="brief-options">
+          <label><input required name="area" value="local" type="radio"> Într-o locație pe care o vizitează</label>
+          <label><input name="area" value="travel" type="radio"> Mă deplasez la ei</label>
+          <label><input name="area" value="remote" type="radio"> În mai multe locuri sau online</label>
+        </div></fieldset>
+        <fieldset><legend><span>4.</span> Ce materiale ai deja?</legend><div class="brief-options">
+          <label><input required name="assets" value="ready" type="radio"> Fotografii și texte</label>
+          <label><input name="assets" value="some" type="radio"> Câteva poze sau informații</label>
+          <label><input name="assets" value="none" type="radio"> Pornesc de la zero</label>
+        </div></fieldset>
+        <fieldset><legend><span>5.</span> Cât de des se schimbă informațiile?</legend><div class="brief-options">
+          <label><input required name="updates" value="rare" type="radio"> Rar, de câteva ori pe an</label>
+          <label><input name="updates" value="often" type="radio"> Des, vreau să le schimb singur</label>
+          <label><input name="updates" value="unsure" type="radio"> Încă nu știu</label>
+        </div></fieldset>
+        <div class="actions"><button type="submit" class="btn primary">Generează brief-ul</button><button type="reset" class="btn ghost">Resetează</button></div>
+      </form>
+      <section class="brief-result" id="brief-result" aria-labelledby="result-title" hidden>
+        <p class="eyebrow">PROPUNERE DE PORNIRE</p>
+        <h3 id="result-title" tabindex="-1">Brief-ul tău</h3>
+        <p id="result-summary"></p>
+        <label for="result-copy">Text gata de copiat</label>
+        <textarea id="result-copy" readonly rows="9"></textarea>
+        <p class="hero-detail">Pentru o ofertă de la Reko Tech, copiază brief-ul și lipește-l în formularul de contact. Alegi tu dacă îl trimiți.</p>
+        <div class="actions"><button id="copy-brief" type="button" class="btn primary">Copiază brief-ul</button><a href="/ro/#contact" class="btn ghost">Deschide formularul de contact</a></div>
+        <p class="form-status" id="copy-status" role="status"></p>
+      </section>
+    </section>
+    <section class="section" id="checklist" aria-labelledby="checklist-title">
+      <header class="section-head"><p class="section-no" aria-hidden="true">02</p><h2 id="checklist-title">Ce să pregătești înainte de ofertă</h2></header>
+      <div class="project-copy">
+        <p>Un brief bun spune ce trebuie să poată face clientul, nu câte butoane vrei pe site. De exemplu, pentru un atelier auto, „vreau să îmi trimită poze înainte de programare” e mai util decât „vreau un site modern”.</p>
+        <ol><li>Numele firmei, localitatea și serviciile pe care vrei să le promovezi.</li><li>Acțiunea principală: apel, mesaj, indicații de acces sau programare.</li><li>Fotografii pe care ai dreptul să le publici, plus program și date de contact actuale.</li><li>Cine va actualiza site-ul și ce costuri vei avea după lansare.</li></ol>
+        <p>Continuă cu <a class="text-link" href="/cat-costa-un-site-de-prezentare/">ghidul de costuri</a> sau vezi <a class="text-link" href="/site-prezentare/">ce poate include un site de prezentare</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap site-footer"><p>Reko Tech · Bogdan Cameniță</p></footer>
+</body>
+</html>
