@@ -214,8 +214,6 @@ const translations = {
 const byId = (id) => document.getElementById(id);
 const read = (key) => { try { return localStorage.getItem(key); } catch { return null; } };
 const save = (key, value) => { try { localStorage.setItem(key, value); } catch {} };
-const buttons = [...document.querySelectorAll("[data-lang]")];
-const languageKey = "reko-lang";
 let activeLanguage = "en";
 let statusKey = "";
 function setStatus(key) {
@@ -233,16 +231,9 @@ function applyLanguage(lang) {
   document.querySelectorAll("[data-i18n-placeholder]").forEach(node => {
     node.placeholder = dict[node.dataset.i18nPlaceholder] || node.placeholder;
   });
-  buttons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.lang === lang)));
   setStatus(statusKey);
-  save(languageKey, lang);
 }
-const saved = read(languageKey);
-const preferred = (navigator.languages || [navigator.language])
-  .map(code => (code || "").split("-")[0].toLowerCase())
-  .find(code => Object.hasOwn(translations, code));
-applyLanguage(Object.hasOwn(translations, saved) ? saved : preferred || "ro");
-buttons.forEach(button => button.addEventListener("click", () => applyLanguage(button.dataset.lang)));
+applyLanguage(document.documentElement.lang);
 byId("year").textContent = String(new Date().getFullYear());
 document.querySelectorAll("[data-email], [data-phone]").forEach(link => {
   const {email, phone} = link.dataset;
@@ -266,7 +257,7 @@ form.addEventListener("submit", async event => {
   try {
     const data = new FormData(form);
     if (!data.has("form-name")) data.set("form-name", form.name || "contact");
-    const result = await fetch(form.getAttribute("action") || location.pathname || "/", {
+    const result = await fetch(form.getAttribute("action") || "/", {
       method: "POST",
       body: new URLSearchParams(data),
       headers: {"Content-Type": "application/x-www-form-urlencoded"},

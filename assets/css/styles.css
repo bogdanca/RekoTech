@@ -16,7 +16,7 @@ h1,h2,h3,p,figure{margin:0} button,input,select,textarea{font:inherit}
 .brand{width:max-content}.brand img{width:7.25rem;height:auto}
 .nav,.lang,.actions,.contact-plain{display:flex;align-items:center;flex-wrap:wrap}
 .nav{gap:1.65rem}.nav a{text-decoration:none;color:var(--muted);font-size:.92rem}.nav a:hover,.text-link:hover,.contact-plain a:hover{color:var(--lime)}
-.lang{justify-self:end;gap:.12rem}.lang button{border:0;background:transparent;color:var(--muted);padding:.45rem .45rem;border-radius:.2rem;cursor:pointer;font: .74rem var(--mono);min-height:35px}.lang button[aria-pressed=true]{color:var(--text);text-decoration:underline;text-decoration-color:var(--lime);text-underline-offset:.32rem}
+.lang{justify-self:end;gap:.12rem}.lang a{display:inline-flex;align-items:center;text-decoration:none;border:0;background:transparent;color:var(--muted);padding:.45rem .45rem;border-radius:.2rem;cursor:pointer;font: .74rem var(--mono);min-height:35px}.lang a[aria-current=page]{color:var(--text);text-decoration:underline;text-decoration-color:var(--lime);text-underline-offset:.32rem}
 .hero{padding-block:clamp(3.75rem,9vw,7.1rem) clamp(3rem,7vw,5.75rem);max-width:55rem}
 .eyebrow,.label,.section-no,.dates,figcaption,.diagram-labels{font-family:var(--mono)}
 .eyebrow,.label{color:var(--lime);font-size:.74rem;letter-spacing:.085em;text-transform:uppercase}.eyebrow{display:flex;align-items:center;gap:.65rem;margin-bottom:1.15rem}.eyebrow>span:first-child{width:.45rem;height:.45rem;background:var(--lime);border-radius:50%;flex:none}
