@@ -1,13 +1,9 @@
-A custom single-page site for Reko Tech's IT consulting practice. It blends handcrafted HTML, modern CSS, and a bit of JavaScript for theme control, motion, and responsive navigation.
+# Reko Tech
 
-## Highlights
-- **Themes & Glow** – Multiple palette presets, animated favicon, and a synced heartbeat background that reacts to mouse/tilt.
-- **Responsive Navigation** – Fancy animated burger menu, accessible mobile panel, and smooth scroll links.
-- **Animated Sections** – Core Skills pills, Experience timeline, hero cards, and contact links use layered gradients plus hover/tilt motion.
-- **Contact Links** – GitHub, LinkedIn, and Gmail tiles with subtle micro-interactions.
+Portofoliul lui Bogdan Cameniță. Site static, fără pas de build: `index.html` și directorul `assets/`.
 
-## Stack
-- HTML5 + CSS3 (no framework)
-- Vanilla JavaScript
-- SVG assets for logo and favicon
-
+- Pagina principală include proiectele, experiența și formularul de contact în engleză, română și rusă.
+- Formularul Netlify păstrează numele `contact`, câmpul ascuns `form-name` și honeypot-ul `bot-field`. Activarea Netlify Forms și notificările rămân setări ale proiectului existent.
+- Pentru test local: `python -m http.server 8000`, apoi deschide `http://localhost:8000`. Pentru o previzualizare fără trimitere, folosește fișierul HTML autonom livrat separat.
+- Pentru publicare, folosește proiectul Netlify existent. Dacă publică din GitHub, pune fișierele în ramura de deploy prin fluxul tău obișnuit. Dacă publică manual, publică folderul static în același proiect. Nu trebuie schimbate domeniile sau DNS-ul.
+- Nu există o poză de prototip în documentația publică verificată; proiectul Petrică este reprezentat printr-o schemă etichetată, nu printr-o fotografie ilustrativă.
